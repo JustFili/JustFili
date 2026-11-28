@@ -25,9 +25,7 @@
 
 ###  Proyectos destacados
 
-| Proyecto | Descripción | Tecnologías |
-|---|---|---|
-|  [**Dino Safari: Crónicas de Isla Ámbar**](https://github.com/JustFili/dino-safari) · [ Jugar](https://kodexcorp.net/juegos/dino-safari/) | Juego 2D de aventura y fotografía prehistórica con modo historia, enciclopedia de especies y jefes. | HTML5 Canvas · Web Audio · Node.js |
+
 
 
 
